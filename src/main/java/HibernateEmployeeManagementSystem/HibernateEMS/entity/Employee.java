@@ -14,7 +14,7 @@ public class Employee {
     private String name;
 
     @Column(nullable = false)
-    private int salary;
+    private Integer salary;
 
     @Column(nullable = false, unique = true)
     private String email;
@@ -27,17 +27,42 @@ public class Employee {
         this.email = email;
     }
 
-    public int getId() { return id; }
-    public String getName() { return name; }
-    public int getSalary() { return salary; }
-    public String getEmail() { return email; }
+	public int getId() {
+		return id;
+	}
 
-    public void setName(String name) { this.name = name; }
-    public void setSalary(int salary) { this.salary = salary; }
-    public void setEmail(String email) { this.email = email; }
+	public void setId(int id) {
+		this.id = id;
+	}
 
-    @Override
-    public String toString() {
-        return id + " | " + name + " | " + salary + " | " + email;
-    }
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public Integer getSalary() {
+		return salary;
+	}
+
+	public void setSalary(Integer salary) {
+		this.salary = salary;
+	}
+
+	public String getEmail() {
+		return email;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
+	}
+
+	@Override
+	public String toString() {
+		return "Employee [id=" + id + ", name=" + name + ", salary=" + salary + ", email=" + email + "]";
+	}
+
+   
 }
